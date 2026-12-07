@@ -1,6 +1,6 @@
 # Maintainer: OGDR
 pkgname=coopvpn-vpn-git
-pkgver=0.26.11.rc.1.r20.g2846013
+pkgver=0.26.12.r6.gc764017
 pkgrel=1
 pkgdesc="CoopVPN desktop client"
 arch=('x86_64')
@@ -26,12 +26,12 @@ makedepends=(
   'qt6-tools'
 )
 
-source=("bitmask-vpn::git+file://$HOME/bitmask-vpn")
+source=("bitmask-vpn::git+https://github.com/OGDR/coopvpn-vpn.git")
 sha256sums=('SKIP')
 
 pkgver() {
   cd "$srcdir/bitmask-vpn"
-  git describe --long --abbrev=7 | sed 's/\([^-]*-g\)/r\1/;s/-/./g'
+  printf "0.26.12.r%s.g%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short=7 HEAD)"
 }
 
 prepare() {
