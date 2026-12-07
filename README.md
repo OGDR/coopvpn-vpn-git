@@ -44,3 +44,18 @@ The PKGBUILD uses the CoopVPN source repository to build the application and cre
 ## License
 
 AGPL-3.0
+
+
+## Screenshots
+
+### CoopVPN on Artix Linux
+
+![CoopVPN desktop](BitmaskCoopVpn.png)
+
+### Disconnected
+
+![CoopVPN disconnected](BitmaskCoopVpn2.png)
+
+### Connected
+
+![CoopVPN connected](BitmaskCoopVpn3.png)
